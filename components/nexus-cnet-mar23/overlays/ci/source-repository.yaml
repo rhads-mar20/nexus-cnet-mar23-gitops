@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: nexus-cnet-mar23-repository
+spec:
+  url: https://github.com/rhads-mar20/nexus-cnet-mar23
